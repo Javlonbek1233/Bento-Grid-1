@@ -1,0 +1,6 @@
+{
+  "name": "Online Learning Platform",
+  "description": "A premium, fully interactive learning platform featuring interactive course players, rich video timelines, quizzes, flashcards, mock checkouts, instructor consulting, and live progress dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
